@@ -24,11 +24,11 @@
 
 本地目录安装（推荐，可随改随生效）：
 
-```
-plugin_manager install_bundle  D:\path\to\dsh-approval-explain
+```sh
+git clone https://github.com/Phoenix1x/dsh-approval-explain.git
 ```
 
-或在 DSH 的「插件」页用 **添加插件** 选择本目录。装好后刷新窗口（Ctrl+R）或重启应用。
+然后在 DSH 的「插件」页用 **添加插件** 选择克隆下来的目录；或在 DSH 会话里让 agent 用 `plugin_manager install_bundle` 指向该目录。装好后刷新窗口（Ctrl+R）或重启应用。
 
 ## 行为
 

@@ -3,7 +3,23 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "license": "MIT",
   "description": "Adds an \"explain your motive / leave a note\" path to the DeepSeek Harness approval dialog, next to Allow and Reject.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "approval",
+    "approval-dialog"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Phoenix1x/dsh-approval-explain.git"
+  },
+  "homepage": "https://github.com/Phoenix1x/dsh-approval-explain#readme",
+  "bugs": {
+    "url": "https://github.com/Phoenix1x/dsh-approval-explain/issues"
+  },
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
