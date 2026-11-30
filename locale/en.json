@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Approval explain",
+    "description": "Adds an \"explain your motive / add a note\" path to the approval dialog: instead of rejecting, ask the agent to justify the pending call, optionally with your own note.",
+    "detail": "docs/DETAIL.md"
+  }
+}
